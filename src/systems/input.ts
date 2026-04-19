@@ -38,6 +38,7 @@ export class InputSystem {
       el.className = `touch-btn ${extraClass} select-none text-green-400 border border-green-600 bg-black bg-opacity-60 rounded text-2xl font-mono px-6 py-4 active:bg-green-900`
       el.addEventListener('touchstart', (e) => { e.preventDefault(); this.state[key] = true }, { passive: false })
       el.addEventListener('touchend', (e) => { e.preventDefault(); this.state[key] = false }, { passive: false })
+      el.addEventListener('touchcancel', (e) => { e.preventDefault(); this.state[key] = false }, { passive: false })
       return el
     }
 
@@ -55,5 +56,10 @@ export class InputSystem {
   consumeFire(): boolean {
     if (this.state.fire) { this.state.fire = false; return true }
     return false
+  }
+
+  destroy(): void {
+    window.removeEventListener('keydown', this.onKeyDown)
+    window.removeEventListener('keyup', this.onKeyUp)
   }
 }
