@@ -14,7 +14,7 @@ import { GameOverScreen } from './screens/gameover'
 type Screen = 'TITLE' | 'PLAYING' | 'GAME_OVER'
 
 const SHIELD_POSITIONS = [130, 280, 430, 580] as const
-const SHIELD_Y = 490
+const SHIELD_Y = 420
 
 export class Game {
   private dc: DrawContext
