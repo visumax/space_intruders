@@ -1,4 +1,4 @@
-export type SoundName = 'laser' | 'invaderDie' | 'playerDie' | 'shieldHit' | 'ufoFlyby' | 'march1' | 'march2' | 'march3' | 'march4'
+export type SoundName = 'laser' | 'invaderDie' | 'playerDie' | 'shieldHit' | 'march1' | 'march2' | 'march3' | 'march4'
 
 export class AudioSystem {
   private ctx: AudioContext | null = null

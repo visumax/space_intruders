@@ -69,7 +69,7 @@ export class Player {
   }
 
   reset(): void {
-    this.x = 400; this.lives = 3
+    this.x = 400; this.y = 550; this.lives = 3
     this.bullet.active = false
     this.invulnTick = 0; this.exploding = false
   }
