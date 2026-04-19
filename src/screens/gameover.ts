@@ -4,7 +4,7 @@ import { getScores, type ScoreEntry } from '../systems/leaderboard'
 const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 '
 
 export class GameOverScreen {
-  private initialsEntry = false
+  initialsEntry = false
   private initials = ['A', 'A', 'A']
   private cursor = 0
   private scores: ScoreEntry[] = []
