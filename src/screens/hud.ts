@@ -16,10 +16,10 @@ export function renderHud(
   dc.text('HI-SCORE', 360, 22, '#fff', 12, 'center')
   dc.text(hiStr, 360, 38, '#0f0', 16, 'center' as CanvasTextAlign)
 
-  dc.text(`WAVE ${wave}`, 760, 22, '#0f0', 12, 'right' as CanvasTextAlign)
+  dc.text(`WAVE ${wave}`, 790, 20, '#0f0', 11, 'right' as CanvasTextAlign)
 
   for (let i = 0; i < lives; i++) {
-    dc.drawPixelSprite(SPRITES.player, 740 - i * 22, 28, '#0f0', 2)
+    dc.drawPixelSprite(SPRITES.player, 778 - i * 24, 30, '#0f0', 2)
   }
 
   dc.rect(0, 46, 800, 1, '#0f0')
